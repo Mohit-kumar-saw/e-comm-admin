@@ -13,7 +13,8 @@ import {
   CreditCard,
   Save,
   Loader2,
-  ChevronRight
+  ChevronRight,
+  Package
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
