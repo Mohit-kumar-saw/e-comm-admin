@@ -64,7 +64,7 @@ export default function LoginPage() {
                   type="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full bg-white/5 border border-white/10 text-white pl-16 pr-6 py-5 rounded-[1.25rem] outline-none focus:border-brand-primary/40 focus:bg-white/[0.08] transition-all placeholder:text-white/20"
+                  className="w-full bg-white/5 border border-white/10 text-black/80 pl-16 pr-6 py-5 rounded-[1.25rem] outline-none focus:border-brand-primary/40 focus:bg-white/[0.08] transition-all placeholder:text-black/20"
                   placeholder="admin@Rangeela.com"
                   required
                 />
@@ -83,7 +83,7 @@ export default function LoginPage() {
                   type="password"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  className="w-full bg-white/5 border border-white/10 text-white pl-16 pr-6 py-5 rounded-[1.25rem] outline-none focus:border-brand-primary/40 focus:bg-white/[0.08] transition-all placeholder:text-white/20"
+                  className="w-full bg-white/5 border border-white/10 text-black/80 pl-16 pr-6 py-5 rounded-[1.25rem] outline-none focus:border-brand-primary/40 focus:bg-white/[0.08] transition-all placeholder:text-black/20"
                   placeholder="••••••••"
                   required
                 />
