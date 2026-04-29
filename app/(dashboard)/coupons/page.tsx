@@ -211,7 +211,7 @@ export default function CouponsPage() {
 
       {/* Create Modal */}
       {showForm && (
-        <div className="fixed inset-0 z-[100] flex items-center justify-center p-6 bg-white/20 backdrop-blur-md">
+        <div className="fixed inset-0 z-[100] flex items-center justify-center p-6 bg-white/20 backdrop-blur-lg top-70">
           <div className="absolute inset-0" onClick={() => setShowForm(false)} />
 
           <div className="w-full max-w-xl bg-white rounded-[3rem] border border-gray-100 shadow-2xl relative z-10 overflow-hidden transform animate-in zoom-in duration-300 max-h-[90vh] flex flex-col">

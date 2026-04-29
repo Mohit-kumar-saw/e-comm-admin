@@ -65,7 +65,7 @@ export default function LoginPage() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   className="w-full bg-white/5 border border-white/10 text-black/80 pl-16 pr-6 py-5 rounded-[1.25rem] outline-none focus:border-brand-primary/40 focus:bg-white/[0.08] transition-all placeholder:text-black/20"
-                  placeholder="admin@Rangeela.com"
+                  placeholder="admin@gmail.com"
                   required
                 />
               </div>
@@ -84,7 +84,7 @@ export default function LoginPage() {
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   className="w-full bg-white/5 border border-white/10 text-black/80 pl-16 pr-6 py-5 rounded-[1.25rem] outline-none focus:border-brand-primary/40 focus:bg-white/[0.08] transition-all placeholder:text-black/20"
-                  placeholder="••••••••"
+                  placeholder="password123"
                   required
                 />
               </div>
@@ -93,7 +93,7 @@ export default function LoginPage() {
             <button
               type="submit"
               disabled={isLoading}
-              className="relative w-full bg-brand-primary hover:bg-accent text-black font-bold py-5 rounded-[1.25rem] shadow-glow transition-all active:scale-[0.98] flex items-center justify-center gap-3 group disabled:opacity-50 disabled:cursor-not-allowed overflow-hidden"
+              className="relative w-full bg-brand-primary hover:bg-accent text-white font-bold py-5 rounded-[1.25rem] shadow-glow transition-all active:scale-[0.98] flex items-center justify-center gap-3 group disabled:opacity-50 disabled:cursor-not-allowed overflow-hidden"
             >
               <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
               <span className="relative z-10 tracking-[0.15em]">
